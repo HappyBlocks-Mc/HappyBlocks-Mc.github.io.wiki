@@ -8,5 +8,3 @@ Sur ce wiki, nous avons quatre sections, destinées à vous permettre d'utiliser
 2. [Qu'est-ce que GitHub, et comment s'en servir](https://github.com/HappyBlocks-Mc/HappyBlocks-Web/wiki/2.-Qu'est-ce-que-GitHub,-et-comment-s'en-servir)
 3. Comment modifier le contenu sur le site
 4. Documentation des différentes parties du sites
-
-(Et @StoneSet, lis les étapes 2 et 3, tu es pas un expert)
